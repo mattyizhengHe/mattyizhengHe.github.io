@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "Website version might be out of date. You can download my complete CV from the right.",
+          description: "Website version might be out of date.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
