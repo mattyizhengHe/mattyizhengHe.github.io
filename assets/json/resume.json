@@ -5,26 +5,30 @@
     "image": "",
     "email": "",
     "phone": "",
-    "url": "https://mattyizhengHe.github.io",
+    "url": "https://mattyizhenghe.github.io",
     "summary": "",
     "location": {},
-    "profiles": [
-      {
-        "network": "Twitter",
-        "username": "AlbertEinstein",
-        "url": "https://twitter.com/AlbertEinstein"
-      }
-    ]
+    "profiles": []
   },
   "work": [
     {
       "name": "McGill University, Mila - Quebec AI Institute",
-      "position": "Research Intern",
+      "position": "Research Intern, Masset Lab",
       "url": "https://massetlab.org",
       "startDate": "2024-09-01",
       "endDate": "present",
-      "summary": "<a href='https://massetlab.org'>[Link].</a>",
-      "highlights": ""
+      "summary": "Supervised by Paul Masset and Jacob Zavatone-Veth (External, Harvard). <a href='https://massetlab.org'>[Link].</a>",
+      "highlights": []
+    },
+    {
+      "name": "RIKEN Center for Brain Science",
+      "position": "Visiting Research Intern, Laboratory for Neural Computation and Adaptation",
+      "location": "Wako, Japan",
+      "url": "https://cbs.riken.jp/en/faculty/t.toyoizumi/",
+      "startDate": "2026-06",
+      "endDate": "2026-08",
+      "summary": "Hosted by Taro Toyoizumi; funded by the IBRO-RIKEN CBS Summer Program 2026.",
+      "highlights": []
     }
   ],
   "education": [
@@ -32,69 +36,112 @@
       "institution": "McGill University",
       "location": "Montreal, Canada",
       "url": "https://www.mcgill.ca",
-      "area": "B.A. & Sc. Honours Cognitive Science & Major Mathematics",
+      "area": "B.A. & Sc. Honours Cognitive Science (Computer Science Focus), Minor Mathematics — CGPA 4.0/4.0 (Top 5%)",
       "studyType": "Undergraduate",
       "startDate": "2023",
       "endDate": "2027",
-      "score": "",
-      "Grad-level courses": ["Stochastic Processes", "Computational Neuroscience"]
+      "score": "4.0/4.0",
+      "courses": [
+        "Stochastic Processes (graduate)",
+        "Convex Optimization (graduate)",
+        "Theory of Machine Learning (graduate)",
+        "Numerical Analysis (graduate)",
+        "Representation Learning (graduate)",
+        "Computational Neuroscience (graduate)",
+        "Honours Analysis 2",
+        "Honours Nonlinear Dynamics",
+        "Real Analysis and Measure Theory (graduate, Fall 2026)",
+        "High-Dimensional Probability (graduate, Fall 2026)",
+        "Functional Analysis (graduate, Winter 2027)",
+        "Reinforcement Learning (graduate, Winter 2027)"
+      ]
     }
   ],
   "awards": [
     {
       "title": "Faculty of Science Scholarship",
-      "date": "2025 – 2026",
+      "date": "2025 – 2027",
       "awarder": "McGill University",
-      "url": "https://www.mcgill.ca/science/research/undergraduate-research/sura",
+      "url": "https://www.mcgill.ca/studentaid/scholarships-aid/current-undergrads/merit",
       "summary": "Established in 1992 by the University to provide awards based on academic achievement to students in the top 5% of the Faculty of Science."
     },
     {
-      "title": "SURA: Science Undergraduate Research Awards",
-      "date": "2025",
-      "awarder": "McGill University",
-      "url": "https://www.mcgill.ca/science/research/undergraduate-research/sura",
-      "summary": "8950 CAD for 15 weeks of full-time research in the summer of 2025."
-    },
-    {
-      "title": "Dean's Honour List (In-course)",
+      "title": "Dean's Honour List",
       "date": "2023 – 2025",
       "awarder": "McGill University",
       "url": "https://www.mcgill.ca/studentaid/scholarships-aid/current-undergrads/merit",
-      "summary": "Top 10% of the Faculty of Science."
+      "summary": "Top 10% of students in the Faculty of Science based on the combined GPA for the fall and winter terms."
     },
     {
-      "title": "SUS Ambassador Fund (SCAF)",
+      "title": "Science Undergraduate Research Awards",
+      "date": "2025",
+      "awarder": "McGill University",
+      "url": "https://www.mcgill.ca/science/research/undergraduate-research/sura",
+      "summary": "$8,950 CAD for 15 weeks of full-time research in the summer of 2025."
+    },
+    {
+      "title": "SUS Ambassador Fund",
       "date": "2025",
       "awarder": "McGill University",
       "url": "https://susmcgill.ca/ambassador-fund",
-      "summary": "750 CAD for travelling to present at COSYNE conference 2025."
+      "summary": "$750 CAD for traveling to present at Computational and Systems Neuroscience (COSYNE) 2025 conference."
     },
     {
       "title": "Tomlinson Undergraduate Award",
       "date": "2025",
       "awarder": "McGill University",
       "url": "https://www.mcgill.ca/ose/awards/team",
-      "summary": "300 CAD for being a mentor in an intro to molecular and cellular biology course."
+      "summary": "Mentoring students in a molecular and cellular biology course."
+    }
+  ],
+  "certificates": [],
+  "publications": [],
+  "languages": [],
+  "interests": [],
+  "references": [],
+  "presentations": [
+    {
+      "title": "Population structure of reward-induced remapping in hippocampal CA1",
+      "venues": [
+        "Montreal Systems Neuroscience Seminar (May 2026)",
+        "Mila NeuroAI Seminar (Mar. 2026)",
+        "Neurobiology and Behaviour (NBB) Seminar, McGill University, co-presented (Nov. 2025)"
+      ]
     }
   ],
   "conference abstract": [
-    {"Conference": "Computational and Systems Neuroscience (COSYNE 2025)",
-    "date": "2025",
-    "title": "Simultaneous detection and mapping in the olfactory bulb",
-    "url": "https://www.cosyne.org/past-conferences"
-  }
-  ],
-  "certificates": [
-  ],
-  "publications": [
-  ],
-  "languages": [
-  ],
-  "interests": [
-  ],
-  "references": [
+    {
+      "Conference": "Computational and Systems Neuroscience (COSYNE 2027)",
+      "date": "2027",
+      "title": "Distributing multidimensional reinforcement learning through midbrain–striatum loop alignment",
+      "url": "https://www.cosyne.org/past-conferences"
+    },
+    {
+      "Conference": "Computational and Systems Neuroscience (COSYNE 2027)",
+      "date": "2027",
+      "title": "Dopaminergic multi-timescale reward learning with biologically-plausible connectivity",
+      "url": "https://www.cosyne.org/past-conferences"
+    },
+    {
+      "Conference": "Computational and Systems Neuroscience (COSYNE 2026)",
+      "date": "2026",
+      "title": "Population structure of reward-induced remapping in the hippocampal CA1",
+      "url": "https://www.cosyne.org/past-conferences"
+    },
+    {
+      "Conference": "Computational and Systems Neuroscience (COSYNE 2025)",
+      "date": "2025",
+      "title": "Simultaneous detection and mapping in the olfactory bulb",
+      "url": "https://www.cosyne.org/past-conferences"
+    }
   ],
   "Workshop attendance": [
+    {
+      "title": "RIKEN CBS Summer Program 2026 Summer School — Development and Disorders: Genes, Networks, and Behavior Across Life (Wako, Japan)",
+      "startDate": "2026-07",
+      "endDate": "2026-07",
+      "url": "https://cbs.riken.jp/en/summer/"
+    },
     {
       "title": "School: Mathematical foundations of data science (Centre de Recherches Mathématiques, CRM)",
       "startDate": "2025-05-20",
@@ -102,10 +149,16 @@
       "url": "https://www.crmath.ca/en/activities/#/type/activity/id/3993"
     },
     {
-      "title": "Workshop: Optimization and learning: theory and applicationse (Centre de Recherches Mathématiques, CRM)",
+      "title": "Workshop: Optimization and learning: theory and applications (Centre de Recherches Mathématiques, CRM)",
       "startDate": "2025-05-27",
       "endDate": "2025-05-30",
       "url": "https://www.crmath.ca/en/activities/#/type/activity/id/3994"
+    },
+    {
+      "title": "Computational and Systems Neuroscience (COSYNE) 2025 Conference & Workshop",
+      "startDate": "2025-04",
+      "endDate": "2025-04",
+      "url": "https://www.cosyne.org/past-conferences"
     }
   ]
 }

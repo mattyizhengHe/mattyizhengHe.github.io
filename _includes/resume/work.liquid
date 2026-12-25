@@ -1,5 +1,6 @@
 <ul class="card-text font-weight-light list-group list-group-flush">
-  {% assign work = data[1] | sort: 'startDate' | reverse %}
+  {% comment %}Render in the order given in assets/json/resume.json rather than by date.{% endcomment %}
+  {% assign work = data[1] %}
   {% for content in work %}
     <li class="list-group-item">
       <div class="row">

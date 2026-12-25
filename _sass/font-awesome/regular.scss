@@ -4,7 +4,7 @@
  * Copyright 2024 Fonticons, Inc.
  */
 @import 'functions';
-@import 'variables';
+@import 'font-awesome/variables';
 
 :root, :host {
   --#{$fa-css-prefix}-style-family-classic: '#{ $fa-style-family }';
